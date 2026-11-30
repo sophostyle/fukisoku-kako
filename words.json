@@ -1,0 +1,450 @@
+[
+  {
+    "id": 1,
+    "meaning": "持ってくる",
+    "pastMeaning": "持ってきた",
+    "present": "bring(s)",
+    "past": "brought"
+  },
+  {
+    "id": 2,
+    "meaning": "建てる",
+    "pastMeaning": "建てた",
+    "present": "build(s)",
+    "past": "built"
+  },
+  {
+    "id": 3,
+    "meaning": "買う",
+    "pastMeaning": "買った",
+    "present": "buy(s)",
+    "past": "bought"
+  },
+  {
+    "id": 4,
+    "meaning": "捕まえる",
+    "pastMeaning": "捕まえた",
+    "present": "catch(es)",
+    "past": "caught"
+  },
+  {
+    "id": 5,
+    "meaning": "感じる",
+    "pastMeaning": "感じた",
+    "present": "feel(s)",
+    "past": "felt"
+  },
+  {
+    "id": 6,
+    "meaning": "たたかう",
+    "pastMeaning": "たたかった",
+    "present": "fight(s)",
+    "past": "fought"
+  },
+  {
+    "id": 7,
+    "meaning": "見つける",
+    "pastMeaning": "見つけた",
+    "present": "find(s)",
+    "past": "found"
+  },
+  {
+    "id": 8,
+    "meaning": "忘れる",
+    "pastMeaning": "忘れた",
+    "present": "forget(s)",
+    "past": "forgot"
+  },
+  {
+    "id": 9,
+    "meaning": "得る",
+    "pastMeaning": "得た",
+    "present": "get(s)",
+    "past": "got"
+  },
+  {
+    "id": 10,
+    "meaning": "持っている",
+    "pastMeaning": "持っていた",
+    "present": "have, has",
+    "past": "had"
+  },
+  {
+    "id": 11,
+    "meaning": "聞く",
+    "pastMeaning": "聞いた",
+    "present": "hear(s)",
+    "past": "heard"
+  },
+  {
+    "id": 12,
+    "meaning": "持つ、つかむ、抱く",
+    "pastMeaning": "持った、つかんだ、抱いた",
+    "present": "hold(s)",
+    "past": "held"
+  },
+  {
+    "id": 13,
+    "meaning": "保つ",
+    "pastMeaning": "保った",
+    "present": "keep(s)",
+    "past": "kept"
+  },
+  {
+    "id": 14,
+    "meaning": "導く",
+    "pastMeaning": "導いた",
+    "present": "lead(s)",
+    "past": "led"
+  },
+  {
+    "id": 15,
+    "meaning": "出発する",
+    "pastMeaning": "出発した",
+    "present": "leave(s)",
+    "past": "left"
+  },
+  {
+    "id": 16,
+    "meaning": "失う",
+    "pastMeaning": "失った",
+    "present": "lose(s)",
+    "past": "lost"
+  },
+  {
+    "id": 17,
+    "meaning": "作る",
+    "pastMeaning": "作った",
+    "present": "make(s)",
+    "past": "made"
+  },
+  {
+    "id": 18,
+    "meaning": "意味する",
+    "pastMeaning": "意味した",
+    "present": "mean(s)",
+    "past": "meant"
+  },
+  {
+    "id": 19,
+    "meaning": "会う",
+    "pastMeaning": "会った",
+    "present": "meet(s)",
+    "past": "met"
+  },
+  {
+    "id": 20,
+    "meaning": "払う",
+    "pastMeaning": "払った",
+    "present": "pay(s)",
+    "past": "paid"
+  },
+  {
+    "id": 21,
+    "meaning": "言う",
+    "pastMeaning": "言った",
+    "present": "say(s)",
+    "past": "said"
+  },
+  {
+    "id": 22,
+    "meaning": "売る",
+    "pastMeaning": "売った",
+    "present": "sell(s)",
+    "past": "sold"
+  },
+  {
+    "id": 23,
+    "meaning": "おくる",
+    "pastMeaning": "おくった",
+    "present": "send(s)",
+    "past": "sent"
+  },
+  {
+    "id": 24,
+    "meaning": "すわる",
+    "pastMeaning": "すわった",
+    "present": "sit(s)",
+    "past": "sat"
+  },
+  {
+    "id": 25,
+    "meaning": "過ごす",
+    "pastMeaning": "過ごした",
+    "present": "spend(s)",
+    "past": "spent"
+  },
+  {
+    "id": 26,
+    "meaning": "立っている",
+    "pastMeaning": "立っていた",
+    "present": "stand(s)",
+    "past": "stood"
+  },
+  {
+    "id": 27,
+    "meaning": "教える",
+    "pastMeaning": "教えた",
+    "present": "teach(es)",
+    "past": "taught"
+  },
+  {
+    "id": 28,
+    "meaning": "話す、教える",
+    "pastMeaning": "話した、教えた",
+    "present": "tell(s)",
+    "past": "told"
+  },
+  {
+    "id": 29,
+    "meaning": "思う",
+    "pastMeaning": "思った",
+    "present": "think(s)",
+    "past": "thought"
+  },
+  {
+    "id": 30,
+    "meaning": "理解する",
+    "pastMeaning": "理解した",
+    "present": "understand(s)",
+    "past": "understood"
+  },
+  {
+    "id": 31,
+    "meaning": "勝つ",
+    "pastMeaning": "勝った",
+    "present": "win(s)",
+    "past": "won"
+  },
+  {
+    "id": 32,
+    "meaning": "…になる",
+    "pastMeaning": "…になった",
+    "present": "become(s)",
+    "past": "became"
+  },
+  {
+    "id": 33,
+    "meaning": "…である",
+    "pastMeaning": "…であった",
+    "present": "am, is, are",
+    "past": "was, were"
+  },
+  {
+    "id": 34,
+    "meaning": "始める",
+    "pastMeaning": "始めた",
+    "present": "begin(s)",
+    "past": "began"
+  },
+  {
+    "id": 35,
+    "meaning": "破る",
+    "pastMeaning": "破った",
+    "present": "break(s)",
+    "past": "broke"
+  },
+  {
+    "id": 36,
+    "meaning": "選ぶ",
+    "pastMeaning": "選んだ",
+    "present": "choose(s)",
+    "past": "chose"
+  },
+  {
+    "id": 37,
+    "meaning": "する",
+    "pastMeaning": "した",
+    "present": "do, does",
+    "past": "did"
+  },
+  {
+    "id": 38,
+    "meaning": "かく",
+    "pastMeaning": "かいた",
+    "present": "draw(s)",
+    "past": "drew"
+  },
+  {
+    "id": 39,
+    "meaning": "飲む",
+    "pastMeaning": "飲んだ",
+    "present": "drink(s)",
+    "past": "drank"
+  },
+  {
+    "id": 40,
+    "meaning": "食べる",
+    "pastMeaning": "食べた",
+    "present": "eat(s)",
+    "past": "ate"
+  },
+  {
+    "id": 41,
+    "meaning": "落ちる",
+    "pastMeaning": "落ちた",
+    "present": "fall(s)",
+    "past": "fell"
+  },
+  {
+    "id": 42,
+    "meaning": "与える",
+    "pastMeaning": "与えた",
+    "present": "give(s)",
+    "past": "gave"
+  },
+  {
+    "id": 43,
+    "meaning": "行く",
+    "pastMeaning": "行った",
+    "present": "go, goes",
+    "past": "went"
+  },
+  {
+    "id": 44,
+    "meaning": "(しだいに)…になる",
+    "pastMeaning": "(しだいに)…になった",
+    "present": "grow(s)",
+    "past": "grew"
+  },
+  {
+    "id": 45,
+    "meaning": "知っている",
+    "pastMeaning": "知っていた",
+    "present": "know(s)",
+    "past": "knew"
+  },
+  {
+    "id": 46,
+    "meaning": "乗る",
+    "pastMeaning": "乗った",
+    "present": "ride(s)",
+    "past": "rode"
+  },
+  {
+    "id": 47,
+    "meaning": "のぼる",
+    "pastMeaning": "のぼった",
+    "present": "rise(s)",
+    "past": "rose"
+  },
+  {
+    "id": 48,
+    "meaning": "見る",
+    "pastMeaning": "見た",
+    "present": "see(s)",
+    "past": "saw"
+  },
+  {
+    "id": 49,
+    "meaning": "歌う",
+    "pastMeaning": "歌った",
+    "present": "sing(s)",
+    "past": "sang"
+  },
+  {
+    "id": 50,
+    "meaning": "話す",
+    "pastMeaning": "話した",
+    "present": "speak(s)",
+    "past": "spoke"
+  },
+  {
+    "id": 51,
+    "meaning": "泳ぐ",
+    "pastMeaning": "泳いだ",
+    "present": "swim(s)",
+    "past": "swam"
+  },
+  {
+    "id": 52,
+    "meaning": "持っていく",
+    "pastMeaning": "持っていった",
+    "present": "take(s)",
+    "past": "took"
+  },
+  {
+    "id": 53,
+    "meaning": "目が覚める",
+    "pastMeaning": "目が覚めた",
+    "present": "wake(s)",
+    "past": "woke"
+  },
+  {
+    "id": 54,
+    "meaning": "書く",
+    "pastMeaning": "書いた",
+    "present": "write(s)",
+    "past": "wrote"
+  },
+  {
+    "id": 55,
+    "meaning": "どきどきする",
+    "pastMeaning": "どきどきした",
+    "present": "beat(s)",
+    "past": "beat"
+  },
+  {
+    "id": 56,
+    "meaning": "切る",
+    "pastMeaning": "切った",
+    "present": "cut(s)",
+    "past": "cut"
+  },
+  {
+    "id": 57,
+    "meaning": "傷つける",
+    "pastMeaning": "傷つけた",
+    "present": "hurt(s)",
+    "past": "hurt"
+  },
+  {
+    "id": 58,
+    "meaning": "…させる",
+    "pastMeaning": "…させた",
+    "present": "let(s)",
+    "past": "let"
+  },
+  {
+    "id": 59,
+    "meaning": "置く、つける",
+    "pastMeaning": "置いた、つけた",
+    "present": "put(s)",
+    "past": "put"
+  },
+  {
+    "id": 60,
+    "meaning": "読む",
+    "pastMeaning": "読んだ",
+    "present": "read(s)",
+    "past": "read [red]"
+  },
+  {
+    "id": 61,
+    "meaning": "準備する",
+    "pastMeaning": "準備した",
+    "present": "set(s)",
+    "past": "set"
+  },
+  {
+    "id": 62,
+    "meaning": "広がる",
+    "pastMeaning": "広がった",
+    "present": "spread(s)",
+    "past": "spread"
+  },
+  {
+    "id": 63,
+    "meaning": "走る",
+    "pastMeaning": "走った",
+    "present": "run(s)",
+    "past": "ran"
+  },
+  {
+    "id": 64,
+    "meaning": "来る",
+    "pastMeaning": "来た",
+    "present": "come(s)",
+    "past": "came"
+  }
+]
