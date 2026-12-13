@@ -147,20 +147,32 @@
     return list.map(normalizeAnswer);
   }
 
+  // 表示用: read [red] → read（発音は red）
+  function showForm(raw) {
+    return raw.replace(/\s*\[(.+?)\]/g, "（発音は $1）");
+  }
+
   // 読み上げ用（bring(s) → bring、read [red] → read）
   function speechText(word) {
     return rawAnswer(word).replace(/\((e?s)\)/g, "").replace(/\s*\[.*?\]/g, "").trim();
   }
 
+  // 「was」「were」のどちらか1つでも、「was, were」「was,were」「was were」のように
+  // 並べて書いても正解。並べた場合は、どれも正しい形であることが条件。
   function isAnswerCorrect(userInput, word) {
     const user = normalizeAnswer(toHalfWidth(userInput));
     if (user === "") return false;
-    return acceptedAnswers(word).includes(user);
+    const accepted = acceptedAnswers(word);
+    if (accepted.includes(user)) return true;
+    const parts = user.split(" ").filter(Boolean);
+    return parts.length > 1 && parts.every((x) => accepted.includes(x));
   }
 
   // 全角英字（ｂｒｉｎｇ）で入力されても判定できるようにする
   function toHalfWidth(str) {
-    return str.replace(/[\uFF21-\uFF3A\uFF41-\uFF5A]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0));
+    return str
+      .replace(/[\uFF21-\uFF3A\uFF41-\uFF5A]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+      .replace(/[\u3001\uFF0C\u30FB\uFF0F\/]/g, " ");
   }
 
   function speak(text) {
@@ -246,14 +258,14 @@
       el.answerInput.classList.add("is-correct");
       el.feedback.className = "feedback is-correct";
       el.feedback.innerHTML = `正解！<span class="feedback-sub"></span>`;
-      el.feedback.querySelector(".feedback-sub").textContent = `${word.meaning}：${word.present} ー ${word.past}`;
+      el.feedback.querySelector(".feedback-sub").textContent = `${word.meaning}：${word.present} ー ${showForm(word.past)}`;
     } else {
       el.answerInput.classList.add("is-wrong");
       el.feedback.className = "feedback is-wrong";
       el.feedback.innerHTML = `不正解<span class="feedback-sub"></span><span class="feedback-sub"></span>`;
       const subs = el.feedback.querySelectorAll(".feedback-sub");
-      subs[0].textContent = `正解：${rawAnswer(word)}`;
-      subs[1].textContent = `${word.meaning}：${word.present} ー ${word.past}`;
+      subs[0].textContent = `正解：${showForm(rawAnswer(word))}`;
+      subs[1].textContent = `${word.meaning}：${word.present} ー ${showForm(word.past)}`;
       state.wrongWords.push({ word, userAnswer: userAnswerRaw.trim() });
     }
 
@@ -305,7 +317,7 @@
           </div>
         `;
         li.querySelector(".w-ja").textContent = promptText(w.word);
-        li.querySelector(".w-correct").textContent = `正解: ${rawAnswer(w.word)}`;
+        li.querySelector(".w-correct").textContent = `正解: ${showForm(rawAnswer(w.word))}`;
         li.querySelector(".w-yours").textContent = `あなたの解答: ${w.userAnswer || "(未入力)"}`;
         el.wrongList.appendChild(li);
       });
