@@ -396,3 +396,7 @@ button, input { font-family: inherit; }
   .card { padding: 26px 18px 22px; }
   .count-options { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ===== まちがえた問題の案内（mistakes.js） ===== */
+.mistake-hint { margin-top: 6px; color: var(--color-wrong, #B3423A); font-weight: 600; }
+.mistake-hint:empty { display: none; }
